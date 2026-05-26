@@ -1,0 +1,33 @@
+h1 {
+  font-size: 32px;
+  color: #4a4a6a;
+  font-family: Nunito Sans;
+}
+h2 {
+  font-size: 24px;
+  color: #6a6a8a;
+}
+p {
+  font-family: Rubik;
+}
+a {
+  color: #7a9cc6; 
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: #5f85b3;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #9a7ac6;
+}
+.mi-caja {
+  background: linear-gradient(135deg, #f3ecff, #edf4ff);
+  color: #3a3a4a;
+  border: 1px solid #d6d6f5;
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 500px;
+}
